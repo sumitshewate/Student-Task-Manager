@@ -8,4 +8,4 @@ A simple project to manage student tasks, assignments, and deadlines efficiently
 - Mark tasks as completed
 
 ## Author
-Sumit Datta
+Sumit Dattatray shewate
